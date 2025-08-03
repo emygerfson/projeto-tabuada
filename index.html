@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Tabuada</title>
+</head>
+<body>
+    <h1>Tabuada</h1>
+    <div class="main">
+        <input id="numero" type="text" placeholder="Numero">
+        <button onclick="mostrarTabuada()">Tabuada</button>
+        <button onclick="limparTabuada()" class="limpar">Limpar</button>
+    </div>
+    <div id="tabuada" class="mostar"></div>
+    
+    <script>
+        const vertabuada = document.getElementById('tabuada')
+
+        function mostrarTabuada(){
+
+            let n = parseFloat(document.getElementById('numero').value)
+
+            let msg=""
+
+            for(let i = 0; i<=10; i++){
+                msg += `${n} x ${i} = ${(n * i)} <br>`
+            }
+            vertabuada.innerHTML = msg
+        }
+        function limparTabuada(){
+            vertabuada.innerHTML = ""
+        }
+    </script>
+</body>
+</html>
